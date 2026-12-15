@@ -146,7 +146,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.5",
-    "bootstrap": "6.0.0-alpha.1",
+    "bootstrap": "6.0.0-alpha.2",
     "oxfmt": "^0.74.0",
     "oxlint": "^1.89.0",
     "postcss": "^8.5.31",
@@ -159,7 +159,7 @@
     "wireit": "^0.14.13"
   },
   "peerDependencies": {
-    "bootstrap": "6.0.0-alpha.1"
+    "bootstrap": "6.0.0-alpha.2"
   },
   "sass": "src/bootstrap-flexoki.scss"
 }
