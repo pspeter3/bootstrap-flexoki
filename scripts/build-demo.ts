@@ -52,9 +52,8 @@ const rewrites: [string | RegExp, string][] = [
   ["/docs/6.0/examples/cheatsheet/", ""],
   ["/docs/6.0/assets/js/color-modes.js", "color-modes.js"],
   ["<title>Cheatsheet · Bootstrap v6.0</title>", "<title>Bootstrap Flexoki</title>"],
-  // Favicons, the canonical link and the theme color belong to getbootstrap.com.
+  // Favicons and the canonical link belong to getbootstrap.com.
   [/<link rel="(?:canonical|apple-touch-icon|icon|manifest|mask-icon)"[^>]*>/g, ""],
-  [/<meta name="theme-color"[^>]*>/g, ""],
   // Leave out the Bootstrap logo.
   [/(<a class="navbar-brand" href="#">)\s*<img [^>]*bootstrap-logo-white\.svg[^>]*>/g, "$1Navbar"],
   [/<img [^>]*bootstrap-logo-white\.svg[^>]*>/g, ""],

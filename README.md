@@ -1,12 +1,12 @@
 # bootstrap-flexoki
 
 [Flexoki](https://stephango.com/flexoki) theme for [Bootstrap 6](https://getbootstrap.com/)
-(`6.0.0-alpha.1`), with light and dark mode.
+(`6.0.0-alpha.2`), with light and dark mode.
 
 ## Install
 
 ```sh
-npm install bootstrap@6.0.0-alpha.1 bootstrap-flexoki
+npm install bootstrap@6.0.0-alpha.2 bootstrap-flexoki
 ```
 
 ## Usage
